@@ -63,3 +63,8 @@
 ## 📰 패치노트
 
 * [📰 패치노트](patchnotes/README.md)
+
+## 💎 진화 모드 도감
+
+* [💎 진화 모드 능력 도감](evolution/README.md)
+  * [🫰 핑거스냅 (진화)](evolution/finger-snap.md)

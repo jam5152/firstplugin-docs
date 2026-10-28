@@ -12,6 +12,7 @@
 | ⚙️ [게임 설정 가이드](guide/settings.md) | `/game 설정`의 각 항목이 하는 일 |
 | 🧬 [특성 안내](guide/traits.md) | 특성 시스템과 특성별 효과 |
 | 📖 [능력 도감](abilities/README.md) | 모든 능력의 스킬·쿨타임·효과 |
+| 💎 [진화 모드 능력 도감](evolution/README.md) | 진화 모드에서만 열리는 진화한 능력 |
 | 📰 [패치노트](patchnotes/README.md) | 버전별 변경 사항 |
 
 ## 🚀 처음 시작하는 분께
