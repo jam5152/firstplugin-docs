@@ -68,3 +68,4 @@
 
 * [💎 진화 모드 능력 도감](evolution/README.md)
   * [🫰 핑거스냅 (진화)](evolution/finger-snap.md)
+  * [💥 자가폭발 (진화)](evolution/self-destruct.md)
