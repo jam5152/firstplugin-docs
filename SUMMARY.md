@@ -9,6 +9,11 @@
 * [⚙️ 게임 설정 가이드](guide/settings.md)
 * [🧬 특성 안내](guide/traits.md)
 
+## 📊 통계
+
+* [📊 밸런스](stats/balance.md)
+* [📈 픽률](stats/pickrate.md)
+
 ## 📖 능력 도감
 
 * [📖 능력 도감](abilities/README.md)
